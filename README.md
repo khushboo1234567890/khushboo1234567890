@@ -1,16 +1,82 @@
-## Hi there 👋
+# Hi 👋, I'm Khushboo Mauriya
 
-<!--
-**khushboo1234567890/khushboo1234567890** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 About Me
+I am passionate about Artificial Intelligence, Data Science, and Machine Learning.  
+I love building intelligent systems, solving real-world problems with data, and continuously learning new technologies.
 
-Here are some ideas to get you started:
+💡 Skilled in:
+- Python Programming
+- SQL & Database Management
+- Data Science & Analytics
+- Machine Learning
+- Deep Learning
+- Natural Language Processing (NLP)
+- Computer Vision (CV)
+- Generative AI
+- MS Office Tools
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠️ Tech Stack
+
+### 👨‍💻 Programming & Database
+- Python
+- SQL
+- MySQL
+
+### 📊 Data Science & AI
+- Pandas
+- NumPy
+- Matplotlib
+- Scikit-learn
+- TensorFlow
+- Keras
+- OpenCV
+
+### 🤖 AI Domains
+- Machine Learning
+- Deep Learning
+- NLP
+- Computer Vision
+- Generative AI
+
+### 🧰 Tools
+- Jupyter Notebook
+- VS Code
+- Git & GitHub
+- MS Excel
+- MS Word
+- PowerPoint
+
+---
+
+## 📈 Currently Learning
+- Advanced Deep Learning
+- Large Language Models (LLMs)
+- AI Automation
+- MLOps
+
+---
+
+## 🌟 Projects
+Here are some areas I work on:
+- AI & ML Projects
+- Data Analysis Projects
+- NLP Applications
+- Computer Vision Systems
+- Image Processing
+- Deep Learning Models
+
+---
+
+## 📫 Connect With Me
+- GitHub: https://github.com/yourusername
+- LinkedIn: https://linkedin.com/in/yourprofile
+- Email: your.email@example.com
+
+---
+
+## ⚡ Fun Fact
+I enjoy exploring new AI technologies and turning ideas into real-world projects.
+
+⭐ Thanks for visiting my profile!
