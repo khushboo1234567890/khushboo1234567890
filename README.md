@@ -1,4 +1,4 @@
-# Hi 👋, I'm Khushboo!!!!
+# Hi 👋, I'm Smart Khushboo
 
 ## 🚀 About Me
 I am passionate about Artificial Intelligence, Data Science, and Machine Learning.  
